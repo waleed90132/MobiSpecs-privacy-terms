@@ -3,320 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Legal & Privacy | MobiSpecs: Phone Compare Offline</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Privacy Policy & Terms - MobiSpecs: Phone Compare Offline</title>
     <style>
-        :root {
-            --bg-dark: #090d16;
-            --card-bg: rgba(18, 24, 38, 0.75);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --accent-cyan: #06b6d4;
-            --accent-indigo: #6366f1;
-            --accent-emerald: #10b981;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: var(--bg-dark);
-            color: var(--text-main);
-            line-height: 1.7;
-            padding: 40px 20px;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.12) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.12) 0%, transparent 40%);
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 880px;
-            margin: 0 auto;
-        }
-
-        .hero-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .app-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 6px 16px;
-            background: rgba(16, 185, 129, 0.1);
-            border: 1px solid rgba(16, 185, 129, 0.3);
-            border-radius: 999px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #34d399;
-            margin-bottom: 18px;
-        }
-
-        .hero-title {
-            font-size: clamp(26px, 4vw, 36px);
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 8px;
-        }
-
-        .hero-subtitle {
-            color: var(--text-muted);
-            font-size: 15px;
-            font-weight: 500;
-        }
-
-        .tab-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            margin-bottom: 30px;
-        }
-
-        .tab-btn {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid var(--card-border);
-            color: var(--text-muted);
-            padding: 10px 22px;
-            border-radius: 12px;
-            font-size: 14px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-
-        .tab-btn.active, .tab-btn:hover {
-            background: linear-gradient(135deg, var(--accent-indigo), var(--accent-cyan));
-            color: #ffffff;
-            border-color: transparent;
-            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
-        }
-
-        .card {
-            background: var(--card-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 36px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-            margin-bottom: 24px;
-        }
-
-        .section-title {
-            font-size: 20px;
-            font-weight: 700;
-            color: #ffffff;
-            margin-top: 28px;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .section-title:first-of-type {
-            margin-top: 0;
-        }
-
-        .section-title span {
-            color: var(--accent-cyan);
-        }
-
-        p {
-            color: var(--text-muted);
-            font-size: 15px;
-            margin-bottom: 16px;
-        }
-
-        ul {
-            list-style: none;
-            margin-bottom: 20px;
-        }
-
-        ul li {
-            position: relative;
-            padding-left: 24px;
-            color: var(--text-muted);
-            font-size: 14.5px;
-            margin-bottom: 10px;
-        }
-
-        ul li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--accent-emerald);
-            font-weight: bold;
-        }
-
-        .highlight-box {
-            background: rgba(99, 102, 241, 0.08);
-            border-left: 4px solid var(--accent-indigo);
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin: 20px 0;
-        }
-
-        .highlight-box p {
-            margin: 0;
-            color: #e2e8f0;
-            font-size: 14px;
-            font-weight: 500;
-        }
-
-        .contact-card {
-            background: linear-gradient(135deg, rgba(30, 27, 75, 0.6), rgba(15, 23, 42, 0.6));
-            border: 1px solid rgba(99, 102, 241, 0.2);
-            border-radius: 16px;
-            padding: 24px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-top: 30px;
-        }
-
-        .contact-info h4 {
-            font-size: 16px;
-            font-weight: 700;
-            color: #ffffff;
-            margin-bottom: 4px;
-        }
-
-        .contact-info p {
-            margin: 0;
-            font-size: 13.5px;
-        }
-
-        .contact-btn {
-            background: #ffffff;
-            color: #0f172a;
-            padding: 10px 20px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-size: 13.5px;
-            font-weight: 700;
-            transition: all 0.2s ease;
-        }
-
-        .contact-btn:hover {
-            background: #e2e8f0;
-            transform: translateY(-2px);
-        }
-
-        footer {
-            text-align: center;
-            color: #64748b;
-            font-size: 13px;
-            margin-top: 40px;
-        }
-
-        @media (max-width: 600px) {
-            .card {
-                padding: 24px;
-            }
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1e293b; background-color: #f8fafc; margin: 0; padding: 24px; }
+        .container { max-width: 800px; margin: 0 auto; background: #ffffff; padding: 36px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+        h1 { color: #0f172a; font-size: 26px; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; }
+        h2 { color: #334155; font-size: 18px; margin-top: 24px; }
+        p, li { color: #475569; font-size: 14.5px; }
+        .badge { display: inline-block; background: #e0f2fe; color: #0284c7; padding: 4px 12px; border-radius: 9999px; font-weight: bold; font-size: 12px; margin-bottom: 16px; }
+        .footer { margin-top: 36px; font-size: 13px; color: #94a3b8; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 16px; }
     </style>
 </head>
 <body>
-
 <div class="container">
-    <header class="hero-header">
-        <div class="app-badge">
-            ⚡ MobiSpecs: Phone Compare Offline
-        </div>
-        <h1 class="hero-title">Privacy Policy & Terms of Service</h1>
-        <p class="hero-subtitle">Official Policies • Last Updated: August 18, 2026</p>
-    </header>
+    <span class="badge">Last Updated: August 18, 2026</span>
+    <h1>Privacy Policy & Terms of Service</h1>
+    <p>Welcome to <strong>MobiSpecs: Phone Compare Offline</strong>. Your privacy is critically important to us. This application operates entirely offline to provide smartphone specifications, benchmark rankings, and device comparison tools without collecting personal user information.</p>
 
-    <div class="tab-buttons">
-        <button class="tab-btn active" onclick="switchTab('privacy')">🔒 Privacy Policy</button>
-        <button class="tab-btn" onclick="switchTab('terms')">📜 Terms of Service</button>
+    <h2>1. Information Collection and Usage</h2>
+    <p><strong>MobiSpecs does not collect, store, or transmit any personal identification information.</strong> The database is embedded locally on your device. All comparison actions, search queries, and bookmarked devices (Favorites) remain strictly on your local device storage.</p>
+
+    <h2>2. Permissions</h2>
+    <p>The app requires minimal device permissions solely necessary for core interface rendering. No access to contacts, precise location, camera, or personal files is requested or utilized.</p>
+
+    <h2>3. In-App Purchases & Advertising</h2>
+    <p>If you choose to purchase the Lifetime Premium upgrade (Ad-Free & Features Unlock), all billing transactions are securely handled directly by Google Play In-App Billing services. We do not process, store, or have access to your financial or credit card information.</p>
+
+    <h2>4. Third-Party Links & Disclaimer</h2>
+    <p>Smartphone technical specifications and AnTuTu benchmark figures are provided for informational and comparative purposes. While we strive for absolute accuracy, specifications may vary by regional manufacturer variations.</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have any questions or support inquiries regarding this Privacy Policy or the application, feel free to reach out to us:</p>
+    <p><strong>Email:</strong> <a href="mailto:waleedalfanjari2020@gmail.com">waleedalfanjari2020@gmail.com</a></p>
+
+    <div class="footer">
+        &copy; 2026 MobiSpecs. All rights reserved.
     </div>
-
-    <!-- PRIVACY POLICY SECTION -->
-    <div id="privacy-section" class="card">
-        <h2 class="section-title"><span>01.</span> Commitment to Privacy</h2>
-        <p>At <strong>MobiSpecs: Phone Compare Offline</strong>, we respect and value your privacy above all else. This application is engineered with an <strong>Offline-First architecture</strong>, meaning that all core smartphone specifications, benchmark data, and comparison engines are fully operational without transmitting personal telemetry or browsing data.</p>
-
-        <div class="highlight-box">
-            <p>🛡️ <strong>Zero Data Tracking:</strong> We do not log, collect, share, or sell your personal information, search queries, or bookmarked devices.</p>
-        </div>
-
-        <h2 class="section-title"><span>02.</span> Offline Data & Local Storage</h2>
-        <p>The entire specifications database is stored locally inside your device. Any features involving user personalization (such as saving devices to Favorites or keeping history) utilize local on-device caching only.</p>
-        <ul>
-            <li>No cloud synchronization of private browsing history.</li>
-            <li>No device identifiers (IMEI, MAC address) collected.</li>
-            <li>No tracking pixels, third-party analytics trackers, or fingerprinting.</li>
-        </ul>
-
-        <h2 class="section-title"><span>03.</span> In-App Purchases & Lifetime Upgrades</h2>
-        <p>If you choose to purchase the <strong>Lifetime Pro (Ad-Free & VIP Features)</strong> upgrade, the transaction is processed directly and securely through <strong>Google Play In-App Billing</strong>. We never view, collect, or store your credit card details or financial credentials.</p>
-
-        <h2 class="section-title"><span>04.</span> App Permissions</h2>
-        <p>MobiSpecs requests only the essential system permissions required for core interface rendering. We explicitly do not request access to contacts, GPS location, microphone, camera, or personal gallery files.</p>
-    </div>
-
-    <!-- TERMS OF SERVICE SECTION -->
-    <div id="terms-section" class="card" style="display: none;">
-        <h2 class="section-title"><span>01.</span> Acceptance of Terms</h2>
-        <p>By downloading, installing, or using <strong>MobiSpecs: Phone Compare Offline</strong>, you agree to comply with and be bound by these terms. If you do not agree with any part of these terms, you should uninstall the application immediately.</p>
-
-        <h2 class="section-title"><span>02.</span> Informational Accuracy & Benchmarks</h2>
-        <p>All phone specifications, hardware dimensions, and AnTuTu benchmark ratings provided within the app are compiled for informational and comparative purposes only. While we rigorously ensure database precision, hardware variations may occasionally occur across regional carrier versions.</p>
-
-        <h2 class="section-title"><span>03.</span> Intellectual Property</h2>
-        <p>All device brand names, logos, trademarks, and registered trademarks (such as Samsung, Apple, Xiaomi, Qualcomm, etc.) belong to their respective corporate owners. Their use within MobiSpecs is strictly for educational, identification, and reference purposes under Fair Use guidelines.</p>
-
-        <h2 class="section-title"><span>04.</span> License & Lifetime Purchase Terms</h2>
-        <p>The Lifetime Pro purchase grants you a personal, non-exclusive, non-transferable license to use the premium features of the app permanently on any Android device linked to your verified Google Play account.</p>
-    </div>
-
-    <!-- CONTACT BANNER -->
-    <div class="contact-card">
-        <div class="contact-info">
-            <h4>Have Questions or Need Direct Support?</h4>
-            <p>Feel free to reach out to our official developer contact.</p>
-        </div>
-        <a href="mailto:waleedalfanjari2020@gmail.com" class="contact-btn">✉️ Contact Developer</a>
-    </div>
-
-    <footer>
-        &copy; 2026 MobiSpecs: Phone Compare Offline. All rights reserved.
-    </footer>
 </div>
-
-<script>
-    function switchTab(tab) {
-        const privacySec = document.getElementById('privacy-section');
-        const termsSec = document.getElementById('terms-section');
-        const buttons = document.querySelectorAll('.tab-btn');
-
-        if (tab === 'privacy') {
-            privacySec.style.display = 'block';
-            termsSec.style.display = 'none';
-            buttons[0].classList.add('active');
-            buttons[1].classList.remove('active');
-        } else {
-            privacySec.style.display = 'none';
-            termsSec.style.display = 'block';
-            buttons[0].classList.remove('active');
-            buttons[1].classList.add('active');
-        }
-    }
-</script>
 </body>
 </html>
